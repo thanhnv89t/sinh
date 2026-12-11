@@ -1,0 +1,4 @@
+# Không đưa lên GitHub: cấu hình máy, bản nháp và file nén
+.claude/
+done/
+*.rar

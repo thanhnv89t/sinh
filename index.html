@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tra cứu lô đất – Sinh Tuệ Minh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="toolbar">
+  <input id="code" list="codes" placeholder="Nhập mã lô, vd SH2168" aria-label="Mã lô" autocomplete="off">
+  <datalist id="codes"></datalist>
+  <button id="btnLoad" class="btn btn-blue">Nạp mã lô</button>
+  <button id="btnPick" class="btn btn-light">Chọn ảnh từ máy</button>
+  <button id="btnPng" class="btn btn-gold">Xuất ảnh PNG</button>
+  <span id="status" role="status"></span>
+</div>
+
+<div class="stage">
+  <div id="poster" class="poster">
+    <div class="panel">
+      <section>
+        <h1 class="title">HÌNH ẢNH TỔNG HỢP LÔ <span id="tCode"></span>
+          <svg class="deco" viewBox="0 0 120 70" aria-hidden="true"><path d="M5 68V30h18v38M23 68V12h22v56M45 68V24h16v44M61 68V4h26v64M87 68V34h28v34M0 68h120M29 20h10M29 28h10M29 36h10M67 12h14M67 20h14M67 28h14M67 36h14" fill="none" stroke="#c99a3e" stroke-width="1.5"/></svg>
+        </h1>
+        <div id="gridTop" class="grid-top"></div>
+      </section>
+      <aside>
+        <div class="card info">
+          <h2>Thông tin chi tiết lô đất</h2>
+          <table><tbody id="info"></tbody></table>
+        </div>
+        <div class="card contact">
+          <div id="logo" class="logo" role="img" aria-label="Logo Sinh Tuệ Minh"></div>
+          <div class="name">Sinh Tuệ Minh</div>
+          <div class="phone">0889.449.131</div>
+          <div class="sub">Nguồn Đất Hòa Lạc • Tư Vấn Bất Động Sản</div>
+        </div>
+      </aside>
+    </div>
+    <div id="gridBottom" class="grid-bottom" hidden></div>
+  </div>
+</div>
+
+<input id="picker" type="file" accept="image/*" multiple hidden>
+
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+<script src="logo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
